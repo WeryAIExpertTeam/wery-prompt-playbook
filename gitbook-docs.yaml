@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Wery Docs
+  structure:
+    - type: space
+      key: wery-prompt-playbook
+      title: Wery Multimodal Prompt Playbook
+      path: playbook
+      default: true
+      content:
+        directory: ./

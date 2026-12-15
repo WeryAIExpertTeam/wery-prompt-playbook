@@ -1,0 +1,7 @@
+site_name: Wery Multimodal Prompt Playbook
+strict: true
+theme: mkdocs
+nav:
+  - English: index.md
+  - 日本語: ja/index.md
+  - 한국어: ko/index.md
